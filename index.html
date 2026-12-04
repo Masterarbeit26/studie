@@ -1,0 +1,19 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Weiterleitung zur Studie</title>
+</head>
+<body>
+    <p>Sie werden zur Studie weitergeleitet ...</p>
+
+    <script>
+        const gruppe = Math.floor(Math.random() * 3);
+        window.location.replace(
+            "https://survey.hs-aalen.de/e2b7f725?gruppe=" + gruppe
+        );
+    </script>
+</body>
+</html>
