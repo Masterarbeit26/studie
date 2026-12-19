@@ -10,7 +10,8 @@
     <p>Sie werden zur Studie weitergeleitet ...</p>
 
     <script>
-        const gruppe = Math.random() < 0.7 ? 1 : 2;
+        const zufall = Math.random();
+const gruppe = zufall < 0.2 ? 0 : zufall < 0.6 ? 1 : 2;
         window.location.replace(
             "https://survey.hs-aalen.de/e2b7f725?gruppe=" + gruppe
         );
